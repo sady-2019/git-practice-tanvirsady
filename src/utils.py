@@ -5,5 +5,10 @@ def add(a,b):
 def subtract(a,b):
     return a - b
 
-def multipy(a,b):
+def multiply(a,b):
     return a*b
+
+def divide(a,b):
+    if b==0:
+        return "Error: Cannot be divided by Zero"
+    return a / b
