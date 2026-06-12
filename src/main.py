@@ -12,4 +12,4 @@ print('Addition: ' , add(20, 15) )
 print('Subtraction: ', subtract(33, 31))
 
 print('Multiply: ', multiply(60,3))
-print('Divide: ', divide(60,0))
+print('Divide: ', divide(1,0))
